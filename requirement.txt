@@ -1,5 +1,5 @@
 streamlit
 pandas
 numpy
-scipy
+scipy.optimize 
 scikit-learn
